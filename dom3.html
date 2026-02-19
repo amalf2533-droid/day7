@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>hello world</h1>
+    <h1>welcome to dom manipulation</h1>
+    <h2 id="myh2" onmouseover="changebg()">this is a heading in the dom</h2>
+    <script>
+        let eles=document.getElementsByTagName("h1")
+        console.log(eles)
+        eles[0].textContent="newcontent"
+        eles[1].style.color="red"
+        //let item=document.getelementbyid("myh2")
+        // let item=document.querySelector("#myh2")
+        // item.style.backgroundColor="yellow"
+        let changebg=()=>
+    {
+        let item=document.querySelector("#myh2")
+        item.style.backgroundColor="yellow"
+    }
+    </script>
+</body>
+</html>

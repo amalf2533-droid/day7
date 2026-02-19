@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body id="page" onresize="changeBgColor()">
+    <h1>event handling</h1>
+    <p id="para" ondblclick="makeCaps()" onmouseover="changecolor()">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ex perspiciatis quia a. Necessitatibus a nostrum unde quos neque. Nesciunt architecto, deserunt corporis magnam possimus explicabo eos ipsa quidem odit sequi?</p>
+    <script>
+        const changeBgColor=()=>
+    {
+        document.getElementById("page").style.backgroundColor="yellow"
+    }
+    const makeCaps=()=>
+    {
+        document.getElementById("para").style.textTransform="uppercase"  
+      }
+    const changecolor=()=>
+    {
+        document.getElementById("para").style.color="red"
+    }
+    </script>
+
+</body>
+</html>
